@@ -4,7 +4,7 @@ As of November 2010, Nicolas Sebrecht has taken over as maintainer of OfflineIMA
 
 You are viewing John's wiki, which is now almost certainly outdated (though you are still welcome to edit and contribute).  You probably want the new OfflineIMAP homepage, which is:
 
-https://github.com/nicolas33/offlineimap
+[[https://github.com/nicolas33/offlineimap]]
 
 The remainder of this page is preserved for historic reasons.  You are welcome to still browse it, but are encouraged to visit the new location for current information.  Again, *much of the information here is no longer accurate*.
 
