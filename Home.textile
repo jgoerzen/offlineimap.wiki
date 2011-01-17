@@ -1,3 +1,15 @@
+h1. OfflineIMAP Has Moved
+
+As of November 2010, Nicolas Sebrecht has taken over as maintainer of OfflineIMAP from John Goerzen, who founded the project and was maintainer from 2002 to 2010.  My hearty thanks to Nicolas for volunteering to take on this task!
+
+You are viewing John's wiki, which is now almost certainly outdated (though you are still welcome to edit and contribute).  You probably want the new OfflineIMAP homepage, which is:
+
+https://github.com/nicolas33/offlineimap
+
+The remainder of this page is preserved for historic reasons.  You are welcome to still browse it, but are encouraged to visit the new location for current information.  Again, *much of the information here is no longer accurate*.
+
+h1. Home
+
 OfflineIMAP is a tool to simplify your e-mail reading. With OfflineIMAP, you can read the same mailbox from multiple computers. You get a current copy of your messages on each computer, and changes you make one place will be visible on all other systems. For instance, you can delete a message on your home computer, and it will appear deleted on your work computer as well. OfflineIMAP is also useful if you want to use a mail reader that does not have IMAP support, has poor IMAP support, or does not provide disconnected operation.
 
 OfflineIMAP works on pretty much any POSIX operating system, such as Linux, BSD operating systems, MacOS X, Solaris, etc.
