@@ -6,7 +6,7 @@ You are viewing John's wiki, which is now almost certainly outdated (though you 
 
 [[https://github.com/OfflineIMAP/offlineimap]]
 
-The remainder of this page is preserved for historic reasons.  You are welcome to still browse it, but are encouraged to visit the new location for current information.  Again, *much of the information here is no longer accurate*.
+**The remainder of this page is preserved for historic reasons.**  You are welcome to still browse it, but are encouraged to visit the new location for current information.  Again, *much of the information here is no longer accurate*.
 
 h1. Home
 
